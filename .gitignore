@@ -1,0 +1,6 @@
+.agents/
+.codex/
+*.tar.gz
+*.tar.gz.sha256
+*.tmp
+*.log
